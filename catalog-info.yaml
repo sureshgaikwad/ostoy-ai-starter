@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: suresh
+  description: AI-assisted OSToy starter service
+  annotations:
+    backstage.io/source-template: template:default/ostoy-ai-starter
+spec:
+  type: service
+  lifecycle: development
+  owner: appdev1
